@@ -99,6 +99,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0055-jump-game) |
+| [0283-move-zeroes](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -107,4 +108,8 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0055-jump-game) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
