@@ -100,6 +100,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0055-jump-game](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0055-jump-game) |
+| [0268-missing-number](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
@@ -114,4 +115,24 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0283-move-zeroes) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0268-missing-number) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
