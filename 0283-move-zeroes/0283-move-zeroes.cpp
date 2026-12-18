@@ -1,19 +1,20 @@
 class Solution {
 public:
-    void moveZeroes(vector<int>& nums) {
-        int l = 0;
-        int r = 0;
-        while(r<nums.size()){
-            if(nums[l] == 0 && nums[r]!=0){
-                swap(nums[l], nums[r]);
-                l++;
-                r++;
-            }else if((nums[l]!=0 && nums[r]!=0)){
-                l++;
-                r++;
-            }else if(nums[l]==0 && nums[r]==0){
-                r++;
-            }
+    void moveZeroes(vector<int>& v) {
+            int l = 0, r = 0;
+        int n = v.size();
+    while(r < n){
+        if(v[l] == 0 && v[r] != 0){
+            swap(v[l], v[r]);
+            l++;
+            r++;
+        }else if(v[l] == 0 && v[r] == 0){
+            r++;
+        }else{
+            l++;
+            r++;
         }
+
+    }
     }
 };
