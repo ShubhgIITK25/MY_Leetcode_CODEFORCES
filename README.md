@@ -98,6 +98,7 @@
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0055-jump-game](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0055-jump-game) |
 | [0283-move-zeroes](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
@@ -111,5 +112,6 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
