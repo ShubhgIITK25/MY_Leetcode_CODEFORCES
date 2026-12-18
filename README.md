@@ -100,12 +100,14 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0055-jump-game](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0055-jump-game) |
+| [0118-pascals-triangle](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0118-pascals-triangle) |
 | [0268-missing-number](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0055-jump-game) |
+| [0118-pascals-triangle](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0118-pascals-triangle) |
 ## Greedy
 |  |
 | ------- |
