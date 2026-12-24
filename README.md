@@ -105,6 +105,7 @@
 | [0189-rotate-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0283-move-zeroes) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -120,6 +121,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0283-move-zeroes) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -155,4 +157,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
