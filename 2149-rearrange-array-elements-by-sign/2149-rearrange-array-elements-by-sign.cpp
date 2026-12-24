@@ -1,20 +1,20 @@
 class Solution {
 public:
     vector<int> rearrangeArray(vector<int>& nums) {
-        int n = nums.size();
-        int even = 0, odd = 1;
-        vector<int> arr(n);
-
-        for(int x : nums) {
-            if(x > 0) {
-                arr[even] = x;
-                even += 2;
-            } else {
-                arr[odd] = x;
-                odd += 2;
+        vector<int> ans(nums.size());
+        int e = 0;
+        int o = 1;
+        for(int i = 0; i< nums.size(); i++){
+            if(nums[i]>0){
+                ans[e] = nums[i];
+                e++;
+                e++;
+            }else{
+               ans[o] = nums[i];
+               o++;
+               o++; 
             }
         }
-
-        return arr;
+        return ans;
     }
 };
