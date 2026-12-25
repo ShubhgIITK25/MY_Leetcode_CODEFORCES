@@ -99,6 +99,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0169-majority-element) |
@@ -109,6 +110,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0118-pascals-triangle) |
 ## Greedy
@@ -148,6 +150,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0169-majority-element) |
 ## Counting
 |  |
