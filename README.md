@@ -98,6 +98,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0055-jump-game) |
@@ -127,6 +128,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/ShubhgIITK25/MY_Leetcode_CODEFORCES/tree/master/0268-missing-number) |
 ## Math
