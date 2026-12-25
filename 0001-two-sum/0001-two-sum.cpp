@@ -1,8 +1,8 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        int n = nums.size();
         unordered_map<int, int> hash;
+        int n = nums.size();
         for(int i = 0; i < n; i++){
             int number = target - nums[i];
             if(hash.find(number) != hash.end()){
@@ -10,6 +10,6 @@ public:
             }
             hash[nums[i]] = i;
         }
-    return {-1, -1};
+        return {-1,-1};
     }
 };
